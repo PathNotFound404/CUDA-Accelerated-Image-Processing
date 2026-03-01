@@ -1,4 +1,4 @@
-# imgcuda
+# Imgcuda
 ### Overview
 This is a CUDA-accelerated image processing library that applies filters to P6 PPM files.
 
